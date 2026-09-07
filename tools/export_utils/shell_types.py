@@ -250,7 +250,7 @@ class PowerShell(Shell):
         print(f'{self.script_file_path}')
 
     def init_file(self) -> None:
-        with open(self.script_file_path, 'w', encoding='utf-8') as fd:
+        with open(self.script_file_path, 'w', encoding='utf-8-sig') as fd:
             # fd.write(f'{self.deactivate_cmd}\n')  TODO in upcoming task IDF-10292
             for var, value in self.new_sifli_sdk_env.items():
                 if var == 'PATH':

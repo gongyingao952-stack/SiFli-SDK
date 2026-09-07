@@ -1,0 +1,42 @@
+{
+    "configurations": [
+        {
+            "name": "SiFli SF32LB52 HCPU",
+            "intelliSenseMode": "gcc-arm",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "includePath": [
+                "D:/SiFli/SiFli-SDK/drivers/Include",
+                "D:/SiFli/SiFli-SDK/drivers/cmsis/include",
+                "D:/SiFli/SiFli-SDK/customer/boards/include",
+                "D:/SiFli/SiFli-SDK/customer/boards/sf32lb52-lchspi-ulp",
+                "D:/SiFli/SiFli-SDK/customer/boards/sf32lb52-lchspi-ulp/hcpu",
+                "D:/SiFli/SiFli-SDK/rtos/rtthread/include",
+                "D:/SiFli/SiFli-SDK/rtos/rtthread/bsp/sifli",
+                "D:/SiFli/SiFli-SDK/rtos/rtthread/bsp/sifli/drivers",
+                "D:/SiFli/SiFli-SDK/rtos/rtthread/components/libc/compilers/common/include",
+                "D:/SiFli/SiFli-SDK/example/get-started/blink/no-os/project",
+                "D:/SiFli/SiFli-SDK/example/get-started/blink/rtt/project/build_sf32lb52-lchspi-ulp_hcpu",
+                "D:/SiFli/SiFli-SDK/example/get-started/blink/rtt/project/build_sf32lb52-lchspi-ulp_hcpu/**",
+                "D:/SiFli/SiFli-SDK/**"
+            ],
+            "defines": [
+                "SOC_BF0_HCPU",
+                "SF32LB52X",
+                "USE_HAL_DRIVER",
+                "HAL_MODULE_ENABLED",
+                "HAL_UART_MODULE_ENABLED",
+                "CONSOLE_UART1"
+            ],
+            "browse": {
+                "path": [
+                    "D:/SiFli/SiFli-SDK/drivers/Include",
+                    "D:/SiFli/SiFli-SDK/customer/boards/include",
+                    "D:/SiFli/SiFli-SDK/rtos/rtthread/include"
+                ],
+                "limitSymbolsToIncludedHeaders": true
+            }
+        }
+    ],
+    "version": 4
+}
