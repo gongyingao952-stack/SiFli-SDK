@@ -26,7 +26,8 @@
                 "USE_HAL_DRIVER",
                 "HAL_MODULE_ENABLED",
                 "HAL_UART_MODULE_ENABLED",
-                "CONSOLE_UART1"
+                "CONSOLE_UART1",
+                "DRV_EPIC_NEW_API"
             ],
             "browse": {
                 "path": [
