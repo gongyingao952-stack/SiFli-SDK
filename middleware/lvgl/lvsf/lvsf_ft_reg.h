@@ -50,7 +50,9 @@ typedef struct
     LVSF_FONT_REGISTER(freetype_font, FONT_TITLE);          \
     LVSF_FONT_REGISTER(freetype_font, FONT_BIGL);           \
     LVSF_FONT_REGISTER(freetype_font, FONT_HUGE);           \
-    LVSF_FONT_REGISTER(freetype_font, FONT_SUPER);
+    LVSF_FONT_REGISTER(freetype_font, FONT_SUPER);          \
+    LVSF_FONT_REGISTER(freetype_font, 88);                  \
+    LVSF_FONT_REGISTER(freetype_font, 96);
 #else
 #define LVSF_FREETYPE_FONT_REGISTER(freetype_font)          \
     extern const lv_font_freetype_lib_dsc_t CONCAT_2(freetype_font, _lib); \

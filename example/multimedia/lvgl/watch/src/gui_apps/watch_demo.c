@@ -429,8 +429,10 @@ void app_watch_entry(void *parameter)
     }
 #else
     {
-        set_date(2022, 7, 1);
-        set_time(9, 0, 0);
+        // 不再每次开机硬编码时间，避免覆盖 RTC 里的真实时间。
+        // 首次需要真实时间时，通过串口 FINSH 执行：set_date(2026,9,8) 和 set_time(HH,MM,SS)
+        // set_date(2022, 7, 1);
+        // set_time(9, 0, 0);
     }
 #endif /* _MSC_VER */
 
@@ -473,7 +475,7 @@ void app_watch_entry(void *parameter)
 #endif /* BSP_USING_PM */
     keypad_default_handler_register(default_keypad_handler);
 
-    gui_app_run("Main");
+    gui_app_run("clock");
     lv_disp_trig_activity(NULL);
 #if defined(GUI_APP_FRAMEWORK)&&(!defined (APP_TRANS_ANIMATION_NONE))
     lvsf_gesture_init(lv_layer_top());
